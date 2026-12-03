@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440" width="400" height="440" role="img" aria-label="Placeholder Foto Kepala Sekolah">
+  <rect width="400" height="440" rx="18" fill="#e2e8f0"/>
+  <rect x="20" y="20" width="360" height="400" rx="14" fill="#0f2942"/>
+  <circle cx="200" cy="155" r="58" fill="#cbd5e1"/>
+  <path d="M95 360 C95 270 305 270 305 360 Z" fill="#cbd5e1"/>
+  <path d="M175 268 L200 315 L225 268 Z" fill="#f59e0b"/>
+  <text x="200" y="395" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#e2e8f0">Placeholder Foto Kepala Sekolah</text>
+</svg>

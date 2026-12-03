@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Ilustrasi Kampus SMK Bangun Nusa Bangsa">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f2942"/>
+      <stop offset="60%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" rx="20" fill="url(#bg)"/>
+  <circle cx="680" cy="100" r="140" fill="#ffffff" fill-opacity="0.06"/>
+  <circle cx="120" cy="420" r="160" fill="#f59e0b" fill-opacity="0.1"/>
+  <!-- Gedung sekolah stylized -->
+  <rect x="140" y="210" width="520" height="190" rx="8" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.3" stroke-width="2"/>
+  <polygon points="120,215 400,120 680,215" fill="#f59e0b" fill-opacity="0.9"/>
+  <rect x="355" y="290" width="90" height="110" rx="4" fill="#0f2942" stroke="#f59e0b" stroke-width="2"/>
+  <!-- Jendela -->
+  <g fill="#e0f2fe" fill-opacity="0.85">
+    <rect x="180" y="245" width="50" height="45" rx="4"/><rect x="255" y="245" width="50" height="45" rx="4"/>
+    <rect x="495" y="245" width="50" height="45" rx="4"/><rect x="570" y="245" width="50" height="45" rx="4"/>
+    <rect x="180" y="315" width="50" height="45" rx="4"/><rect x="255" y="315" width="50" height="45" rx="4"/>
+    <rect x="495" y="315" width="50" height="45" rx="4"/><rect x="570" y="315" width="50" height="45" rx="4"/>
+  </g>
+  <text x="400" y="445" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff">SMK BANGUN NUSA BANGSA</text>
+  <text x="400" y="470" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#cbd5e1">Placeholder Foto Gedung Sekolah — Ganti dengan foto resmi di assets/images/placeholders/hero-sekolah.svg</text>
+</svg>
